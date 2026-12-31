@@ -4,7 +4,7 @@
   </dd>
 
   <dt>Why not red light?</dt>
-  <dd>TBDlink to humorous anecdote</dd>
+  <dd>TBD link to humorous anecdote</dd>
 
   <dt>Why infra-red</dt>
   <dd>TBD</dd>
