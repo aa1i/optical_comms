@@ -2,7 +2,7 @@
 Optical Communicarions with 940nm infrared
 
 ## projects 
-- sun_shield - design files (freecad, openscad, stl) for a sun shield for the Delta II lenses
+- [sun_shield]( https://github.com/aa1i/optical_comms/tree/main/sun_shield)- design files (freecad, openscad, stl) for a sun shield for the Delta II lenses
 
 ## Science
 TBD
@@ -19,6 +19,9 @@ TBD
 ## Test Equipment and Setups
 TBD
 
+Documentation
+-----
+[folder with misc docs](https://github.com/aa1i/optical_comms/tree/main/docs)
 
 references
 ------
